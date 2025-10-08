@@ -1,17 +1,15 @@
+import javax.jws.WebParam.Mode;
 
 public class MySwingMVCApp {
 
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
-		  // Assemble all the pieces of the MVC
-		  Model m = new Model("Sylvain", "Saurel");
-		  View v = new View("MVC with SSaurel");
-		  Controller c = new Controller(m, v);
-		  
-		  // create scanner
-		  Scanner scanner = new Scanner();
-		  
-		  c.initController();
+		Model model = new Model();
+
+        Controller controller = new Controller(model, null);
+        Scanner scanner = new Scanner(controller);
+		View view = new View(controller, scanner);
+		controller.setView(view);
+        view.setVisible(true);
 	}
 
 }
