@@ -1,26 +1,26 @@
+import java.util.ArrayList;
+import java.util.List;
 
+import javax.jws.WebParam.Mode;
 public class Model {
-	 private String firstname;
-	 private String lastname;
-	 
-	 public Model(String firstname, String lastname) {
-	  this.firstname = firstname;
-	  this.lastname = lastname;
+	 private List<String[]> scanneditems = new ArrayList<>();
+	 private double subtotal = 0.0;
+
+
+	 public Model() { 
+
+	 }
+	 public void addItem(String upc, String name, double price){
+		scanneditems.add(new String[]{upc,name,String.format("%.2f", price)});
+		subtotal += price;
+	 }
+
+	 public List<String[]> getItems(){
+		return scanneditems;
+	 }
+
+	 public double getSubtotal() {
+		return subtotal;
 	 }
 	 
-	 public String getFirstname() {
-	  return firstname;
-	 }
-	 
-	 public void setFirstname(String firstname) {
-	  this.firstname = firstname;
-	 }
-	 
-	 public String getLastname() {
-	  return lastname;
-	 }
-	 
-	 public void setLastname(String lastname) {
-	  this.lastname = lastname;
-	 }
 }
