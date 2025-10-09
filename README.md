@@ -4,7 +4,7 @@ Example of an MVC design based on Swing. Answer questions 1 & 2 in this README f
 # Group Work Breakdown
 | Group Member     | Task / Responsibility                         |
 |------------------|-----------------------------------------------|
-| Khalid Badri     |                Deliverables 1 and Doc Formatting                               |
+| Khalid Badri     |                Deliverables 1 and Readme                              |
 | Ihsan            |                                              Deliverables 4 | 
 | Titobi            |                                               Deliverables 2 & 3|
 
@@ -27,3 +27,6 @@ Example of an MVC design based on Swing. Answer questions 1 & 2 in this README f
     
 
 2. **Describe Interaction Pattern and the difference between MVC from class:** The MVC design used in the assignment is component based, with the view and controller partly merged through event listeners. This has a contrast to the conventional MVC design which is centralized and has clearly seperated layers.
+
+# Deliverable 4
+
