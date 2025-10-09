@@ -1,0 +1,5 @@
+12345 Coffee 8.32
+67890 Muffin 2.50
+54321 Sandwich 5.75
+98765 Juice 3.20
+13579 Donut 1.99
