@@ -30,3 +30,5 @@ Example of an MVC design based on Swing. Answer questions 1 & 2 in this README f
 
 # Deliverable 4
 
+![Sequence Diagram](Sequence.png)
+
